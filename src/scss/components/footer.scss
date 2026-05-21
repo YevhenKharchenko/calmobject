@@ -1,5 +1,6 @@
 .footer {
-  background: #1a1c28;
+  background: #0d101b;
+  border-top: 1px solid #1e202c;
 
   @include media(desktop) {
   }
@@ -47,9 +48,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 124px;
+  gap: 157px;
 
   @include media(desktop) {
+    gap: 77px;
   }
 }
 
@@ -57,7 +59,7 @@
 }
 
 .footer-link {
-  font-family: 'Afacad', sans-serif;
+  font-family: 'Handjet', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
@@ -70,7 +72,7 @@
 }
 
 .footer-text {
-  font-family: 'Afacad', sans-serif;
+  font-family: 'Handjet', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
