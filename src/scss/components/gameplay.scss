@@ -2,12 +2,10 @@
 }
 
 .gameplay-bg-wrapper {
-  padding-top: 64px;
-  padding-bottom: 80px;
+  padding-top: 80px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
-  overflow: hidden;
 
   @include media(desktop) {
     max-width: 1440px;
@@ -15,86 +13,96 @@
 }
 
 .gameplay-container {
+  padding: 0;
+
   @include media(desktop) {
   }
 }
 
 .gameplay-content-wrapper {
+  padding: 0 16px;
+
   @include media(desktop) {
+    padding: 0 120px;
   }
 }
 
-.gameplay-swiper-container {
-  max-width: 283px;
-  margin-left: auto;
-  margin-right: auto;
+.gameplay-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
 
   @include media(desktop) {
-    max-width: 1440px;
-  }
-}
-
-.gameplay-swiper-container.show {
-  visibility: visible;
-}
-
-.gameplay-swiper-wrapper {
-  @include media(desktop) {
-    display: flex;
+    flex-direction: row;
     justify-content: center;
+    align-items: stretch;
     gap: 32px;
   }
 }
 
 .gameplay-slide {
-  box-shadow: 0 4px 0 0 #1a1c28;
-  background: #516073;
-  border-radius: 16px;
+  background: #1e202c;
+  border-radius: 4px;
   padding: 16px;
-  display: flex !important;
-  flex-direction: column;
+  display: flex;
   align-items: center;
-  gap: 16px;
-  max-width: 283px;
-
-  &:not(:first-child) {
-    .gameplay-item-text {
-      max-width: 130px;
-
-      @include media(desktop) {
-      }
-    }
-  }
+  gap: 24px;
 
   @include media(desktop) {
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
     max-width: 210px;
   }
 }
 
-.gameplay-img {
+.gameplay-item-number {
+  font-family: 'Silkscreen', sans-serif;
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 1;
+  color: #954dc8;
+
+  @include media(desktop) {
+  }
+}
+
+.gameplay-item-text-wrapper {
+  width: 100%;
+
   @include media(desktop) {
   }
 }
 
 .gameplay-item-title {
-  font-family: 'Afacad', sans-serif;
+  font-family: 'Handjet', sans-serif;
   font-weight: 400;
-  font-size: 16px;
+  font-size: 24px;
   line-height: 1.5;
-  text-align: center;
   color: #fafafa;
+  margin-bottom: 16px;
 
   @include media(desktop) {
+    text-align: center;
   }
 }
 
 .gameplay-item-text {
-  font-family: 'Afacad', sans-serif;
+  font-family: 'Handjet', sans-serif;
   font-weight: 400;
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.5;
-  text-align: center;
-  color: #fafafa;
+  color: #bebebe;
+
+  @include media(desktop) {
+    text-align: center;
+  }
+}
+
+.gameplay-img {
+  margin-top: 32px;
+  margin-left: auto;
+  margin-right: auto;
 
   @include media(desktop) {
   }

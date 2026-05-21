@@ -4,9 +4,16 @@
 }
 
 .about-bg-wrapper {
-  padding-top: 64px;
+  padding-top: 80px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
 
   @include media(desktop) {
+    padding-top: 120px;
+    padding-bottom: 270px;
+    max-width: 1440px;
+    position: relative;
   }
 }
 
@@ -14,6 +21,7 @@
   padding: 0;
 
   @include media(desktop) {
+    padding: 0 120px;
   }
 }
 
@@ -21,7 +29,7 @@
   padding: 0 16px;
 
   @include media(desktop) {
-    padding: 0 120px;
+    padding: 0;
   }
 }
 
@@ -31,15 +39,17 @@
 }
 
 .about-text {
-  font-family: 'Afacad', sans-serif;
+  font-family: 'Handjet', sans-serif;
   font-weight: 400;
   font-size: 24px;
   line-height: 1.5;
   text-align: center;
-  color: #1a1c28;
-  margin-bottom: 32px;
+  color: #fafafa;
 
   @include media(desktop) {
+    text-align: left;
+    max-width: 584px;
+    margin-left: 103px;
   }
 }
 
@@ -52,9 +62,15 @@
 }
 
 .about-img {
+  margin-top: 16px;
   margin-left: auto;
   margin-right: auto;
 
   @include media(desktop) {
+    margin: 0;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
   }
 }
