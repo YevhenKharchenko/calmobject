@@ -1,0 +1,89 @@
+.progression-section {
+  @include media(desktop) {
+  }
+}
+
+.progression-bg-wrapper {
+  padding-top: 64px;
+  padding-bottom: 80px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 1440px;
+  }
+}
+
+.progression-container {
+  @include media(desktop) {
+  }
+}
+
+.progression-content-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.progression-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+  }
+}
+
+.progression-slide {
+  box-shadow: 0 4px 0 0 #1a1c28;
+  background: #516073;
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 343px;
+
+  @include media(desktop) {
+  }
+}
+
+.progression-img {
+  margin-bottom: 16px;
+
+  @include media(desktop) {
+  }
+}
+
+.progression-item-title {
+  border-bottom: 1px solid #ff5400;
+  padding-top: 8px;
+  font-family: 'Afacad', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.5;
+  text-align: center;
+  color: #fafafa;
+  width: 100%;
+  margin-bottom: 8px;
+
+  @include media(desktop) {
+  }
+}
+
+.progression-item-text {
+  font-family: 'Afacad', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #fafafa;
+
+  @include media(desktop) {
+  }
+}
